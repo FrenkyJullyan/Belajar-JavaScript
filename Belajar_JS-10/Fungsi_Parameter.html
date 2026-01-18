@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Contoh Fungsi dengan Parameter</title>
+</head>
+<body>
+
+    <h1>Fungsi dengan Parameter</h1>
+    <p>Buka console (Ctrl+Shift+I) untuk melihat output.</p>
+    <div id="output"></div>
+
+    <script>
+        function hitungLuasPersegi(sisi) {
+            let luas = sisi * sisi;
+            return luas;
+        }
+
+        let sisiPersegi = 5;
+        let luasPersegi = hitungLuasPersegi(sisiPersegi);
+
+        let outputText = `Luas persegi dengan sisi ${sisiPersegi} adalah ${luasPersegi}.`;
+
+        document.getElementById("output").innerText = outputText;
+        console.log(outputText);
+        
+        let sisiLain = 10;
+        let luasLain = hitungLuasPersegi(sisiLain);
+        console.log(`Luas persegi dengan sisi ${sisiLain} adalah ${luasLain}.`);
+
+    </script>
+
+</body>
+</html>
