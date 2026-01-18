@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Contoh Manipulasi Array</title>
+</head>
+<body>
+
+    <h1>Manipulasi Elemen Array</h1>
+    <p>Buka console (Ctrl+Shift+I) untuk melihat output.</p>
+
+    <script>
+        let hobi = ["Membaca", "Menulis"];
+        console.log("Hobi awal:", hobi);
+
+        hobi.push("Berenang", "Olahraga");
+        console.log("Setelah push:", hobi);
+        
+        let hobiTerakhir = hobi.pop();
+        console.log("Hobi yang di-pop:", hobiTerakhir);
+        console.log("Setelah pop:", hobi);
+
+        let hobiPertama = hobi.shift();
+        console.log("Hobi yang di-shift:", hobiPertama);
+        console.log("Setelah shift:", hobi);
+
+        hobi.unshift("Melukis", "Menyanyi");
+        console.log("Setelah unshift:", hobi);
+
+        hobi.splice(1, 2, "Main Game", "Jalan-jalan");
+        console.log("Setelah splice:", hobi);
+
+    </script>
+
+</body>
+</html>
