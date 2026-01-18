@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>DOM: Create Element</title>
+</head>
+<body>
+
+    <h1>Daftar Buah</h1>
+    <ul id="daftar-buah">
+        <li>Apel</li>
+    </ul>
+
+    <button onclick="tambahBuah()">Tambah Buah</button>
+
+    <script>
+        function tambahBuah() {
+            const daftar = document.getElementById("daftar-buah");
+
+            const itemBaru = document.createElement("li");
+
+            const teksItem = document.createTextNode("Jeruk");
+
+            itemBaru.appendChild(teksItem);
+
+            daftar.appendChild(itemBaru);
+            
+            console.log("Elemen baru telah dibuat dan ditambahkan.");
+        }
+    </script>
+
+</body>
+</html>
