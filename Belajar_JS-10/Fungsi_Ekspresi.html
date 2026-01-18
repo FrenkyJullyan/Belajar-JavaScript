@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Contoh Fungsi Ekspresi (Anonymous)</title>
+</head>
+<body>
+
+    <h1>Fungsi sebagai Ekspresi (Anonymous Function)</h1>
+    <p>Buka console (Ctrl+Shift+I) untuk melihat output.</p>
+    <div id="output"></div>
+
+    <script>
+        const sapa = function(nama) {
+            return `Halo, ${nama}!`;
+        };
+
+        let namaOrang = "Budi";
+        let sapaan = sapa(namaOrang);
+
+        document.getElementById("output").innerText = sapaan;
+        console.log(sapaan);
+        
+        console.log(sapa("Ani"));
+    </script>
+
+</body>
+</html>
