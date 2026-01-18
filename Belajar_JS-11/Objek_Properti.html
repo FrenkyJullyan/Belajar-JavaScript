@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Contoh Properti Objek</title>
+</head>
+<body>
+
+    <h1>Mengelola Properti Objek</h1>
+    <p>Buka console (Ctrl+Shift+I) untuk melihat output.</p>
+
+    <script>
+        let person = {
+            name: "Alice",
+            age: 30
+        };
+        console.log("Objek awal:", person);
+        
+        let personName = person.name;
+        let personAge = person["age"];
+        console.log("Nama:", personName);
+        console.log("Usia:", personAge);
+
+        person.address = "Jakarta";
+        person["isMarried"] = false;
+        console.log("Setelah menambah properti:", person);
+
+        delete person.age;
+        console.log("Setelah menghapus properti 'age':", person);
+
+    </script>
+
+</body>
+</html>
