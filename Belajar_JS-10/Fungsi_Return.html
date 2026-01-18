@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Contoh Fungsi dengan Return Value</title>
+</head>
+<body>
+
+    <h1>Fungsi dengan Nilai Kembali (Return)</h1>
+    <p>Buka console (Ctrl+Shift+I) untuk melihat output.</p>
+    <div id="hasil"></div>
+
+    <script>
+        function isGanjil(angka) {
+            if (angka % 2 !== 0) {
+                return true;
+            } else {
+                return false;
+            }
+        }
+
+        let angka1 = 7;
+        let angka2 = 10;
+
+        let hasil1 = isGanjil(angka1);
+        let hasil2 = isGanjil(angka2);
+        
+        let outputText = `Apakah ${angka1} ganjil? ${hasil1}. Apakah ${angka2} ganjil? ${hasil2}.`;
+
+        document.getElementById("hasil").innerText = outputText;
+        console.log(`Apakah ${angka1} ganjil?`, hasil1);
+        console.log(`Apakah ${angka2} ganjil?`, hasil2);
+
+    </script>
+
+</body>
+</html>
