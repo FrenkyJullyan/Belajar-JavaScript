@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Contoh Deklarasi Fungsi</title>
+</head>
+<body>
+
+    <h1>Deklarasi dan Pemanggilan Fungsi</h1>
+    <p>Buka console (Ctrl+Shift+I) untuk melihat output.</p>
+    <button onclick="panggilSalam()">Panggil Fungsi</button>
+    <div id="hasil"></div>
+
+    <script>
+        function ucapkanSalam() {
+            return "Halo! Selamat Pagi.";
+        }
+        
+        function panggilSalam(){
+            let salam = ucapkanSalam();
+            document.getElementById("hasil").innerText = salam;
+            console.log(salam);
+        }
+
+        panggilSalam();
+    </script>
+
+</body>
+</html>
