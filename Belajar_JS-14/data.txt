@@ -1,0 +1,2 @@
+Ini adalah konten dari file data.txt yang berhasil diambil melalui AJAX.
+Selamat, Anda berhasil!
