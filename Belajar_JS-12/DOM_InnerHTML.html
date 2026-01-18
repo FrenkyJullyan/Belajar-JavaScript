@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>DOM: innerHTML</title>
+</head>
+<body>
+
+    <div id="konten">
+        <p>Ini adalah konten awal.</p>
+    </div>
+
+    <button onclick="ubahKonten()">Ubah Konten</button>
+
+    <script>
+        function ubahKonten() {
+            const kontenDiv = document.getElementById("konten");
+
+            kontenDiv.innerHTML = "<h2>Konten Telah Diubah!</h2><p>Ini adalah konten baru yang memiliki tag <strong>HTML</strong> di dalamnya.</p>";
+
+            console.log("Konten div telah diubah menggunakan innerHTML.");
+            console.log(kontenDiv.innerHTML);
+        }
+    </script>
+
+</body>
+</html>
