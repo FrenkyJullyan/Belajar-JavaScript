@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Contoh Mengakses dan Mengubah Array</title>
+</head>
+<body>
+
+    <h1>Mengakses dan Mengubah Elemen Array</h1>
+    <p>Buka console (Ctrl+Shift+I) untuk melihat output.</p>
+
+    <script>
+        let fruits = ["Apel", "Jeruk", "Mangga", "Pisang"];
+        console.log("Isi awal array fruits:", fruits);
+
+        let fruitPertama = fruits[0];
+        console.log("Buah pertama (indeks 0):", fruitPertama);
+
+        let fruitTerakhir = fruits[fruits.length - 1];
+        console.log("Buah terakhir:", fruitTerakhir);
+
+        fruits[2] = "Anggur";
+        console.log("Isi array fruits setelah diubah:", fruits);
+
+        let tidakAda = fruits[10];
+        console.log("Mengakses indeks di luar jangkauan (indeks 10):", tidakAda);
+    </script>
+
+</body>
+</html>
