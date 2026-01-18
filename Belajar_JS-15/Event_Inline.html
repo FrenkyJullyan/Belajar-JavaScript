@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Event Handling: Inline</title>
+</head>
+<body>
+
+    <h1>Event Handler Inline pada Atribut HTML</h1>
+    
+    <button onclick="showAlert()">Klik Saya</button>
+    
+    <div onmouseover="ubahWarna(this, 'lightgray')" onmouseout="ubahWarna(this, 'white')" style="padding: 20px; border: 1px solid black; margin-top: 10px;">
+        Arahkan mouse ke sini
+    </div>
+
+    <script>
+        function showAlert() {
+            alert("Tombol diklik!");
+            console.log("Event 'onclick' terjadi.");
+        }
+
+        function ubahWarna(element, warna) {
+            element.style.backgroundColor = warna;
+            console.log(`Event mouse terjadi, warna diubah menjadi ${warna}`);
+        }
+    </script>
+
+</body>
+</html>
