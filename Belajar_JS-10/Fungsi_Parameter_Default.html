@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Contoh Fungsi dengan Parameter Default</title>
+</head>
+<body>
+
+    <h1>Fungsi dengan Parameter Default</h1>
+    <p>Buka console (Ctrl+Shift+I) untuk melihat output.</p>
+
+    <script>
+        function sapa(nama = "Pengunjung", waktu = "Pagi") {
+            console.log(`Halo ${nama}, Selamat ${waktu}!`);
+        }
+
+        sapa();
+        sapa("Andi");
+        sapa("Citra", "Malam");
+
+    </script>
+
+</body>
+</html>
