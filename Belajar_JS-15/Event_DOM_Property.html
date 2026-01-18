@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Event Handling: DOM Property</title>
+</head>
+<body>
+
+    <h1>Event Handler pada Properti DOM</h1>
+
+    <button id="tombolKlik">Klik Saya</button>
+    <input type="text" id="inputTeks" placeholder="Ketik sesuatu...">
+
+    <p id="hasil"></p>
+
+    <script>
+        const tombol = document.getElementById("tombolKlik");
+        const input = document.getElementById("inputTeks");
+        const hasil = document.getElementById("hasil");
+
+        tombol.onclick = function() {
+            hasil.innerText = "Tombol baru saja diklik!";
+            console.log("Event 'onclick' pada tombol terjadi.");
+        };
+        
+        input.onfocus = function() {
+            input.style.backgroundColor = "lightyellow";
+            console.log("Input sedang fokus.");
+        };
+
+        input.onblur = function() {
+            input.style.backgroundColor = "";
+            console.log("Input kehilangan fokus.");
+        };
+        
+        input.onkeyup = function() {
+            hasil.innerText = "Anda mengetik: " + input.value;
+            console.log("Anda mengetik:", input.value);
+        };
+
+    </script>
+
+</body>
+</html>
