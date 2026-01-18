@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Event Object</title>
+</head>
+<body>
+
+    <h1>Melihat Event Object</h1>
+    <p>Klik di mana saja di dalam area kotak di bawah.</p>
+    
+    <div id="area-klik" style="height: 200px; width: 100%; border: 2px solid blue; background-color: #f0f8ff;"></div>
+
+    <pre id="output"></pre>
+
+    <script>
+        const area = document.getElementById("area-klik");
+        const output = document.getElementById("output");
+
+        function tampilkanInfoEvent(event) {
+            console.log(event);
+
+            let info = `
+Tipe Event: ${event.type}
+Target ID: ${event.target.id}
+Posisi X (client): ${event.clientX}
+Posisi Y (client): ${event.clientY}
+Tombol Alt ditekan? ${event.altKey}
+Tombol Ctrl ditekan? ${event.ctrlKey}
+Tombol Shift ditekan? ${event.shiftKey}
+            `;
+            
+            output.textContent = info;
+        }
+
+        area.addEventListener("click", tampilkanInfoEvent);
+
+    </script>
+
+</body>
+</html>
