@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Event Handling: addEventListener</title>
+</head>
+<body>
+
+    <h1>Event Handler dengan addEventListener</h1>
+
+    <button id="tombolAksi">Lakukan Sesuatu</button>
+
+    <script>
+        const tombol = document.getElementById("tombolAksi");
+
+        function aksiSatu() {
+            console.log("Aksi 1 dijalankan!");
+        }
+
+        function aksiDua() {
+            console.log("Aksi 2 juga dijalankan!");
+            alert("Aksi 2!");
+        }
+
+        tombol.addEventListener("click", aksiSatu);
+        tombol.addEventListener("click", aksiDua);
+
+    </script>
+
+</body>
+</html>
