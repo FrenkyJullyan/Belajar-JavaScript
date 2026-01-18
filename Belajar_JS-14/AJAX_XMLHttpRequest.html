@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Contoh AJAX</title>
+</head>
+<body>
+
+    <h1>Contoh AJAX dengan XMLHttpRequest</h1>
+    <div id="hasil" style="border: 1px solid black; padding: 10px; margin-top: 10px;">
+        Hasil akan ditampilkan di sini...
+    </div>
+    <br>
+    <button onclick="ambilData()">Ambil Data dari Server</button>
+
+    <script>
+        function ambilData() {
+            const hasilDiv = document.getElementById("hasil");
+            const xhr = new XMLHttpRequest();
+
+            xhr.onreadystatechange = function() {
+                if (this.readyState == 4 && this.status == 200) {
+                    hasilDiv.innerHTML = this.responseText;
+                    console.log("Data berhasil diambil:", this.responseText);
+                } else if (this.readyState == 4) {
+                    hasilDiv.innerHTML = "Gagal mengambil data.";
+                    console.error("Gagal mengambil data. Status:", this.status);
+                }
+            };
+
+            xhr.open("GET", "data.txt", true);
+            xhr.send();
+            
+            hasilDiv.innerHTML = "Memuat data...";
+        }
+    </script>
+
+</body>
+</html>
