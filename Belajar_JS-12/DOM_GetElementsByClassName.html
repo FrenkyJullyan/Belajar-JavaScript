@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>DOM: getElementsByClassName</title>
+</head>
+<body>
+
+    <h1 class="info">Judul dengan kelas 'info'</h1>
+    <p>Paragraf biasa.</p>
+    <p class="info">Paragraf dengan kelas 'info'.</p>
+    <div class="info">Div dengan kelas 'info'.</div>
+
+    <button onclick="ubahInfo()">Ubah Elemen 'info'</button>
+
+    <script>
+        function ubahInfo() {
+            const elemenInfo = document.getElementsByClassName("info");
+
+            for (let i = 0; i < elemenInfo.length; i++) {
+                elemenInfo[i].innerHTML = "Elemen ini memiliki kelas 'info' dan sudah <strong>diubah</strong>!";
+                elemenInfo[i].style.backgroundColor = "yellow";
+            }
+            console.log(elemenInfo);
+        }
+    </script>
+
+</body>
+</html>
