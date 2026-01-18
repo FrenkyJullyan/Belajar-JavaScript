@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Contoh Objek Bersarang (Nested Object)</title>
+</head>
+<body>
+
+    <h1>Objek Bersarang (Nested Object)</h1>
+    <p>Buka console (Ctrl+Shift+I) untuk melihat output.</p>
+
+    <script>
+        let student = {
+            id: "S001",
+            name: "Doni",
+            contact: {
+                email: "doni@example.com",
+                phone: "08123456789"
+            },
+            address: {
+                street: "Jl. Merdeka No. 10",
+                city: "Bandung",
+                postalCode: "40111"
+            }
+        };
+
+        console.log("Objek student:", student);
+
+        let studentEmail = student.contact.email;
+        console.log("Email mahasiswa:", studentEmail);
+        
+        let studentCity = student.address.city;
+        console.log("Kota mahasiswa:", studentCity);
+
+        student.address.city = "Jakarta";
+        console.log("Kota setelah diubah:", student.address.city);
+        
+    </script>
+
+</body>
+</html>
