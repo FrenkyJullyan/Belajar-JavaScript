@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>DOM: Mengubah Style</title>
+</head>
+<body>
+
+    <h1 id="judul">Ubah Style Teks Ini</h1>
+    
+    <button onclick="ubahStyle()">Ubah Style</button>
+    <button onclick="resetStyle()">Reset</button>
+
+    <script>
+        function ubahStyle() {
+            const judul = document.getElementById("judul");
+
+            judul.style.color = "white";
+            judul.style.backgroundColor = "darkblue";
+            judul.style.padding = "20px";
+            judul.style.textAlign = "center";
+            judul.style.borderRadius = "10px";
+            
+            console.log("Style telah diubah.");
+        }
+        
+        function resetStyle() {
+            const judul = document.getElementById("judul");
+
+            judul.style.color = "";
+            judul.style.backgroundColor = "";
+            judul.style.padding = "";
+            judul.style.textAlign = "";
+            judul.style.borderRadius = "";
+
+            console.log("Style telah direset.");
+        }
+    </script>
+
+</body>
+</html>
