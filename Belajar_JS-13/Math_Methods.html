@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Objek Math: Methods</title>
+</head>
+<body>
+
+    <h1>Objek Math: Methods</h1>
+    <p>Buka console (Ctrl+Shift+I) untuk melihat output.</p>
+
+    <script>
+        console.log("--- Pembulatan ---");
+        console.log("Math.round(4.7):", Math.round(4.7)); // ke integer terdekat
+        console.log("Math.ceil(4.2):", Math.ceil(4.2));   // ke atas
+        console.log("Math.floor(4.7):", Math.floor(4.7)); // ke bawah
+
+        console.log("\n--- Pangkat dan Akar ---");
+        console.log("Math.pow(2, 3):", Math.pow(2, 3));     // 2 pangkat 3
+        console.log("Math.sqrt(64):", Math.sqrt(64));   // akar kuadrat
+        console.log("Math.cbrt(27):", Math.cbrt(27));   // akar kubik
+
+        console.log("\n--- Nilai Maksimum dan Minimum ---");
+        console.log("Math.max(5, 10, 2):", Math.max(5, 10, 2));
+        console.log("Math.min(5, 10, 2):", Math.min(5, 10, 2));
+
+        console.log("\n--- Angka Acak (Random) ---");
+        console.log("Math.random():", Math.random()); // Angka antara 0 dan 1
+        let randomInt = Math.floor(Math.random() * 10) + 1; // Angka integer antara 1 dan 10
+        console.log("Angka acak (1-10):", randomInt);
+        
+        console.log("\n--- Absolut ---");
+        console.log("Math.abs(-5.5):", Math.abs(-5.5));
+        
+    </script>
+
+</body>
+</html>
