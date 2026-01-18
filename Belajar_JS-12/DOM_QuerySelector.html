@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>DOM: querySelector</title>
+</head>
+<body>
+
+    <div id="main">
+        <p class="content">Paragraf pertama di dalam div main.</p>
+        <p class="content">Paragraf kedua di dalam div main.</p>
+    </div>
+    <p class="content">Paragraf di luar div.</p>
+
+    <button onclick="ubahTeks()">Ubah Teks</button>
+
+    <script>
+        function ubahTeks() {
+            const pPertama = document.querySelector("p.content");
+            pPertama.style.color = "red";
+            pPertama.innerHTML = "<code>querySelector</code> menyeleksi elemen <strong>pertama</strong> yang cocok.";
+
+            const semuaPContent = document.querySelectorAll("#main p.content");
+            for (let i = 0; i < semuaPContent.length; i++) {
+                semuaPContent[i].style.backgroundColor = "#eee";
+            }
+            console.log("querySelectorAll('#main p.content') menemukan:", semuaPContent);
+        }
+    </script>
+
+</body>
+</html>
