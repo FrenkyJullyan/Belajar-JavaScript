@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Contoh Method pada Objek</title>
+</head>
+<body>
+
+    <h1>Method pada Objek</h1>
+    <p>Buka console (Ctrl+Shift+I) untuk melihat output.</p>
+    <div id="output"></div>
+
+    <script>
+        let calculator = {
+            brand: "Casio",
+            add: function(a, b) {
+                return a + b;
+            },
+            subtract: function(a, b) {
+                return a - b;
+            }
+        };
+
+        let sum = calculator.add(10, 5);
+        let difference = calculator.subtract(10, 5);
+
+        let outputText = `Hasil 10 + 5 = ${sum}. Hasil 10 - 5 = ${difference}.`;
+        document.getElementById("output").innerText = outputText;
+
+        console.log("Hasil penjumlahan:", sum);
+        console.log("Hasil pengurangan:", difference);
+
+        let person = {
+            firstName: "John",
+            lastName: "Doe",
+            getFullName: function() {
+                return this.firstName + " " + this.lastName;
+            }
+        };
+
+        console.log("Nama Lengkap:", person.getFullName());
+
+    </script>
+
+</body>
+</html>
